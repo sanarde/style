@@ -1,5 +1,11 @@
 # Sanar Style
 
+> [!NOTE]
+> **Repository Mirrors**
+>
+> - **git.nuros.org** ([sanarde/style](https://git.nuros.org/sanarde/style)): primary, self-hosted Forgejo instance, accounts restricted to the core team.
+> - **GitHub** ([sanarde/style](https://github.com/sanarde/style)): mirror for external contributors. Issues and Pull Requests opened here are welcome and are reviewed and processed by the core team.
+
 ## About
 
 Shared Material You theme, icon font and base QML components for SanarDE applications.
