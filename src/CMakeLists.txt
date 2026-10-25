@@ -42,3 +42,40 @@ target_include_directories(sanar-style PUBLIC
 )
 
 target_link_libraries(sanar-style PUBLIC Qt6::Core Qt6::Gui Qt6::Quick Qt6::DBus)
+
+set(SANAR_STYLE_QMLDIR ${CMAKE_INSTALL_LIBDIR}/qt6/qml CACHE STRING "QML import directory, relative to the install prefix")
+set(module_dir ${SANAR_STYLE_QMLDIR}/Sanar/Style)
+file(RELATIVE_PATH libdir_from_module "${CMAKE_INSTALL_PREFIX}/${module_dir}" "${CMAKE_INSTALL_FULL_LIBDIR}")
+set_target_properties(sanar-styleplugin PROPERTIES INSTALL_RPATH "$ORIGIN/${libdir_from_module}")
+
+install(TARGETS sanar-style EXPORT SanarStyleTargets
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    INCLUDES DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/sanar-style)
+install(TARGETS sanar-styleplugin LIBRARY DESTINATION ${module_dir})
+install(FILES
+    ${CMAKE_BINARY_DIR}/qml/Sanar/Style/qmldir
+    ${CMAKE_BINARY_DIR}/qml/Sanar/Style/sanar-style.qmltypes
+    DESTINATION ${module_dir})
+install(FILES
+    Style.h
+    ColorSet.h
+    Palettes.h
+    Theme.h
+    Icons.h
+    SeuratClient.h
+    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/sanar-style)
+
+include(CMakePackageConfigHelpers)
+set(cmake_dir ${CMAKE_INSTALL_LIBDIR}/cmake/SanarStyle)
+configure_package_config_file(${PROJECT_SOURCE_DIR}/cmake/SanarStyleConfig.cmake.in
+    ${PROJECT_BINARY_DIR}/SanarStyleConfig.cmake
+    INSTALL_DESTINATION ${cmake_dir})
+write_basic_package_version_file(${PROJECT_BINARY_DIR}/SanarStyleConfigVersion.cmake
+    VERSION ${PROJECT_VERSION}
+    COMPATIBILITY SameMajorVersion)
+install(EXPORT SanarStyleTargets NAMESPACE SanarStyle:: FILE SanarStyleTargets.cmake
+    DESTINATION ${cmake_dir})
+install(FILES
+    ${PROJECT_BINARY_DIR}/SanarStyleConfig.cmake
+    ${PROJECT_BINARY_DIR}/SanarStyleConfigVersion.cmake
+    DESTINATION ${cmake_dir})

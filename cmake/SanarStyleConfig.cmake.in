@@ -1,0 +1,6 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(Qt6 @Qt6_VERSION_MAJOR@.@Qt6_VERSION_MINOR@ COMPONENTS Core Gui Quick DBus)
+
+include("${CMAKE_CURRENT_LIST_DIR}/SanarStyleTargets.cmake")
