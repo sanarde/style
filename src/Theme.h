@@ -18,6 +18,7 @@ class Theme : public QObject
     Q_PROPERTY(QVariantList palettes READ palettes CONSTANT FINAL)
     Q_PROPERTY(Mode mode READ mode WRITE setMode NOTIFY changed FINAL)
     Q_PROPERTY(bool dark READ dark NOTIFY changed FINAL)
+    Q_PROPERTY(bool seurat READ seurat NOTIFY changed FINAL)
     Q_PROPERTY(QColor desk READ desk NOTIFY changed FINAL)
     Q_PROPERTY(QColor background READ background NOTIFY changed FINAL)
     Q_PROPERTY(QColor surfaceLowest READ surfaceLowest NOTIFY changed FINAL)
@@ -55,6 +56,7 @@ public:
     QVariantList palettes() const;
     Mode mode() const { return m_mode; }
     bool dark() const;
+    bool seurat() const { return m_seurat.available(); }
     void setPalette(const QString &id);
     void setMode(Mode mode);
 
