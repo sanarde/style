@@ -9,6 +9,7 @@ qt_add_qml_module(sanar-style
     OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/qml/Sanar/Style
     QML_FILES
         qml/Icon.qml
+        qml/DropdownButton.qml
         qml/IconButton.qml
         qml/PillButton.qml
         qml/StateLayer.qml

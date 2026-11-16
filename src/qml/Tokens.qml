@@ -17,6 +17,7 @@ QtObject {
     readonly property int labelLarge: 14
     readonly property int labelMedium: 12
     readonly property int bodyMedium: 14
+    readonly property int bodyLarge: 16
     readonly property int titleMedium: 16
     readonly property int titleLarge: 22
 
