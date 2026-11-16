@@ -7,7 +7,7 @@ Item {
     property bool filled: false
     property int iconSize: 24
     property color color: "transparent"
-    property color hoverColor: Qt.alpha(Theme.onSurface, 0.1)
+    property color hoverColor: Qt.alpha(Theme.onSurface, Tokens.hoverOpacity)
     property color iconColor: Theme.onSurfaceVariant
     property string label
     property real radius: height / 2
