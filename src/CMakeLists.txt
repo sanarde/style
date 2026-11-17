@@ -12,6 +12,7 @@ qt_add_qml_module(sanar-style
         qml/DropdownButton.qml
         qml/IconButton.qml
         qml/PillButton.qml
+        qml/Slider.qml
         qml/StateLayer.qml
         qml/Tokens.qml
     SOURCES

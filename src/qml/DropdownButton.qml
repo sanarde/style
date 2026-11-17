@@ -47,7 +47,7 @@ Rectangle {
         anchors.right: parent.right
         anchors.rightMargin: 4
         anchors.verticalCenter: parent.verticalCenter
-        name: "expand_more"
+        name: "arrow_drop_down"
         rotation: button.expanded ? 180 : 0
         font.pixelSize: 24
 
