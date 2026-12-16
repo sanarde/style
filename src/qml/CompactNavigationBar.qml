@@ -47,6 +47,12 @@ Rectangle {
                         name: item.modelData.icon
                         filled: item.active
                         color: item.contentColor
+                        scale: item.active ? 1 : 0.9
+
+                        Behavior on scale {
+                            SpringAnimation { spring: 5; damping: 0.3; epsilon: 0.001 }
+                        }
+
                         anchors.verticalCenter: parent.verticalCenter
                     }
 

@@ -22,7 +22,7 @@ Item {
     scale: pressed ? pressedScale : 1
 
     Behavior on scale {
-        SpringAnimation { spring: 5; damping: 0.35; epsilon: 0.001 }
+        SpringAnimation { spring: 5; damping: 0.3; epsilon: 0.001 }
     }
 
     Accessible.role: Accessible.Button
@@ -42,16 +42,16 @@ Item {
             ColorAnimation { duration: 150 }
         }
         Behavior on topLeftRadius {
-            SpringAnimation { spring: 5; damping: 0.35; epsilon: 0.25 }
+            SpringAnimation { spring: 5; damping: 0.3; epsilon: 0.25 }
         }
         Behavior on topRightRadius {
-            SpringAnimation { spring: 5; damping: 0.35; epsilon: 0.25 }
+            SpringAnimation { spring: 5; damping: 0.3; epsilon: 0.25 }
         }
         Behavior on bottomLeftRadius {
-            SpringAnimation { spring: 5; damping: 0.35; epsilon: 0.25 }
+            SpringAnimation { spring: 5; damping: 0.3; epsilon: 0.25 }
         }
         Behavior on bottomRightRadius {
-            SpringAnimation { spring: 5; damping: 0.35; epsilon: 0.25 }
+            SpringAnimation { spring: 5; damping: 0.3; epsilon: 0.25 }
         }
 
         Rectangle {
