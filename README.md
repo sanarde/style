@@ -53,7 +53,7 @@ SanarStyle::init();
 import Sanar.Style
 ```
 
-The module provides the `Theme` and `Icons` singletons and the `Icon` and `IconButton` components.
+The module provides the `Theme`, `Icons` and `Type` (typography tokens) singletons and the `Icon`, `IconButton`, `Button`, `ConnectedButtonGroup`, `GroupedList`, `GroupedListRow`, `CompactNavigationBar`, `FabMenu`, `WavyProgress`, `LargeTopAppBar` and `Avatar` components. Interactive components share `Pressable`, which morphs the corner radii to 12 and scales the item to 0.95 while pressed, using spring animations.
 
 ## Colors
 
@@ -63,7 +63,7 @@ When `seuratd` is running on the session bus (`org.nuros.sanar.seurat`), `Theme`
 
 Built-in palettes are in `resources/palettes`. Additional palettes are read from `$XDG_DATA_HOME/sanar/palettes/*.json` (usually `~/.local/share/sanar/palettes`). A file with the id of a built-in palette replaces it. Files with a missing or invalid color are ignored.
 
-A palette file has an `id`, a `name` (a string or an object keyed by language code with an `en` fallback) and two color tables, `light` and `dark`. Each table must contain all keys listed in `resources/palettes/10-teal.json`, with colors written as `#RRGGBB`.
+A palette file has an `id`, a `name` (a string or an object keyed by language code with an `en` fallback) and two color tables, `light` and `dark`. Each table must contain all keys listed in `resources/palettes/10-teal.json`, with colors written as `#RRGGBB`. The keys `secondary`, `onSecondary` and `onTertiary` are optional; when missing they default to `onSecondaryContainer`, `secondaryContainer` and `tertiaryContainer`.
 
 ## Acknowledgments
 

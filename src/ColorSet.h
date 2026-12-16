@@ -18,9 +18,12 @@ struct ColorSet {
     QRgb onPrimary;
     QRgb primaryContainer;
     QRgb onPrimaryContainer;
+    QRgb secondary;
+    QRgb onSecondary;
     QRgb secondaryContainer;
     QRgb onSecondaryContainer;
     QRgb tertiary;
+    QRgb onTertiary;
     QRgb tertiaryContainer;
     QRgb onTertiaryContainer;
     QRgb errorContainer;

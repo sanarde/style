@@ -34,9 +34,12 @@ class Theme : public QObject
     Q_PROPERTY(QColor onPrimary READ onPrimary NOTIFY changed FINAL)
     Q_PROPERTY(QColor primaryContainer READ primaryContainer NOTIFY changed FINAL)
     Q_PROPERTY(QColor onPrimaryContainer READ onPrimaryContainer NOTIFY changed FINAL)
+    Q_PROPERTY(QColor secondary READ secondary NOTIFY changed FINAL)
+    Q_PROPERTY(QColor onSecondary READ onSecondary NOTIFY changed FINAL)
     Q_PROPERTY(QColor secondaryContainer READ secondaryContainer NOTIFY changed FINAL)
     Q_PROPERTY(QColor onSecondaryContainer READ onSecondaryContainer NOTIFY changed FINAL)
     Q_PROPERTY(QColor tertiary READ tertiary NOTIFY changed FINAL)
+    Q_PROPERTY(QColor onTertiary READ onTertiary NOTIFY changed FINAL)
     Q_PROPERTY(QColor tertiaryContainer READ tertiaryContainer NOTIFY changed FINAL)
     Q_PROPERTY(QColor onTertiaryContainer READ onTertiaryContainer NOTIFY changed FINAL)
     Q_PROPERTY(QColor errorContainer READ errorContainer NOTIFY changed FINAL)
@@ -77,9 +80,12 @@ public:
     QColor onPrimary() const { return QColor(set().onPrimary); }
     QColor primaryContainer() const { return QColor(set().primaryContainer); }
     QColor onPrimaryContainer() const { return QColor(set().onPrimaryContainer); }
+    QColor secondary() const { return QColor(set().secondary); }
+    QColor onSecondary() const { return QColor(set().onSecondary); }
     QColor secondaryContainer() const { return QColor(set().secondaryContainer); }
     QColor onSecondaryContainer() const { return QColor(set().onSecondaryContainer); }
     QColor tertiary() const { return QColor(set().tertiary); }
+    QColor onTertiary() const { return QColor(set().onTertiary); }
     QColor tertiaryContainer() const { return QColor(set().tertiaryContainer); }
     QColor onTertiaryContainer() const { return QColor(set().onTertiaryContainer); }
     QColor errorContainer() const { return QColor(set().errorContainer); }
