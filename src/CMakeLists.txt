@@ -27,6 +27,7 @@ qt_add_qml_module(sanar-style
         qml/WavyProgress.qml
         qml/LargeTopAppBar.qml
         qml/Avatar.qml
+        qml/WindowControls.qml
     SOURCES
         Style.h
         Style.cpp
