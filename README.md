@@ -53,7 +53,7 @@ SanarStyle::init();
 import Sanar.Style
 ```
 
-The module provides the `Theme`, `Icons` and `Type` (typography tokens) singletons and the `Icon`, `IconButton`, `Button`, `ConnectedButtonGroup`, `GroupedList`, `GroupedListRow`, `CompactNavigationBar`, `FabMenu`, `WavyProgress`, `LargeTopAppBar` and `Avatar` components. Interactive components share `Pressable`, which morphs the corner radii to 12 and scales the item to 0.95 while pressed, using spring animations.
+The module provides the `Theme`, `Icons` and `Type` (typography tokens) singletons and the `Icon`, `IconButton`, `Button`, `ConnectedButtonGroup`, `GroupedList`, `GroupedListRow`, `CompactNavigationBar`, `FabMenu`, `WavyProgress`, `LargeTopAppBar`, `Avatar` and `WindowControls` components. Interactive components share `Pressable`, which morphs the corner radii to 12 and scales the item to 0.95 while pressed, using spring animations.
 
 ## Colors
 
