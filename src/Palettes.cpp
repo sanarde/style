@@ -40,6 +40,18 @@ const Field fields[] = {
     {"onErrorContainer", &ColorSet::onErrorContainer},
 };
 
+struct OptionalField {
+    const char *key;
+    QRgb ColorSet::*member;
+    QRgb ColorSet::*fallback;
+};
+
+const OptionalField optionalFields[] = {
+    {"secondary", &ColorSet::secondary, &ColorSet::onSecondaryContainer},
+    {"onSecondary", &ColorSet::onSecondary, &ColorSet::secondaryContainer},
+    {"onTertiary", &ColorSet::onTertiary, &ColorSet::tertiaryContainer},
+};
+
 bool parseSet(const QJsonObject &object, ColorSet &set)
 {
     for (const Field &field : fields) {
@@ -47,6 +59,10 @@ bool parseSet(const QJsonObject &object, ColorSet &set)
         if (!color.isValid())
             return false;
         set.*field.member = color.rgb();
+    }
+    for (const OptionalField &field : optionalFields) {
+        const QColor color(object.value(QLatin1String(field.key)).toString());
+        set.*field.member = color.isValid() ? color.rgb() : set.*field.fallback;
     }
     return true;
 }
