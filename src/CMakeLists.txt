@@ -28,6 +28,7 @@ qt_add_qml_module(sanar-style
         qml/LargeTopAppBar.qml
         qml/Avatar.qml
         qml/WindowControls.qml
+        qml/EmptyState.qml
     SOURCES
         Style.h
         Style.cpp
